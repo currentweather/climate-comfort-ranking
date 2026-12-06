@@ -41,4 +41,6 @@ This dataset is published under [CC BY 4.0](LICENSE). Please credit it as:
 
 > CurrentWeather, Climate comfort ranking of big cities, 2015–2024, https://currentweather.org/comfort-ranking
 
+Also published with a DOI on Zenodo, [10.5281/zenodo.24889941](https://doi.org/10.5281/zenodo.24889941), and mirrored on [Kaggle](https://www.kaggle.com/datasets/currentweatherorg/climate-comfort-ranking-of-big-cities-2015-2024) and [Hugging Face](https://huggingface.co/datasets/currentweather/climate-comfort-ranking).
+
 Questions: support@currentweather.org
