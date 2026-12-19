@@ -1,6 +1,6 @@
 # Climate comfort ranking of big cities, 2015–2024
 
-How often the weather is comfortable in 491 cities with more than a million people, by month and for the whole year. Each value is the share of daylight hours in 2015–2024 rated Great (85 or more out of 100) on a past-weather version of the [CurrentWeather comfort score](https://currentweather.org/comfort), calculated from hourly ERA5 data.
+How often the weather is comfortable in 473 big cities, by month and for the whole year. Each value is the share of daylight hours in 2015–2024 rated Great (85 or more out of 100) on a past-weather version of the [CurrentWeather comfort score](https://currentweather.org/comfort), calculated from hourly ERA5 data.
 
 The same numbers are shown, with filters by month and country, at [currentweather.org/comfort-ranking](https://currentweather.org/comfort-ranking).
 
@@ -10,7 +10,7 @@ The same numbers are shown, with filters by month and country, at [currentweathe
 
 | Column | Meaning |
 | --- | --- |
-| `city` | City name (GeoNames) |
+| `city` | City name (GeoNames); a few names occur twice in one country, the `page` column tells them apart |
 | `country`, `country_code` | Country name and ISO 3166-1 alpha-2 code |
 | `page` | The city's page on currentweather.org |
 | `jan` … `dec` | Share of daylight hours rated Great in that month, %, rounded to a whole number |
@@ -29,11 +29,16 @@ The same numbers are shown, with filters by month and country, at [currentweathe
 - Clouds, fog, smog, thunder and UV are not counted: a mild, dry hour counts as Great even when it is grey or hazy.
 - ERA5 covers squares of about 28 km, so coasts, hills and local winds are smoothed out. In a check against weather stations in 9 cities, ERA5 daily highs were mostly 0.5 to 2.6 °C lower.
 - 17 cities whose ERA5 square lies more than 300 m higher or lower than the city, or more than 30 km away, are left out. Cities that share a square with a bigger one are listed once.
+- Cities are places with 1 million people or more in GeoNames; for some the count covers the wider municipality or metro area. Parts of a bigger city (for example Queens in New York) and towns counted with their whole district are left out.
 
 ## Sources and licence
 
 - ERA5 hourly data on single levels, [time series](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries), Copernicus Climate Change Service (C3S). Hersbach, H. et al. (2020), The ERA5 global reanalysis, Quarterly Journal of the Royal Meteorological Society 146, 1999–2049, doi:10.1002/qj.3803.
-- City names and coordinates: [GeoNames](https://www.geonames.org/), CC BY 4.0.
+- City names, coordinates and population: [GeoNames](https://www.geonames.org/), CC BY 4.0.
+
+## Changes
+
+- 2026-12-19: 19 places left out that are parts of a bigger city or towns whose GeoNames population is that of a whole district (Queens, Sadr City, Soweto, Baoshan, Qingpu and Fengxiang (districts of Shanghai), Najafgarh, Rasapudipalem, Puyang in Zhejiang, Amua Ichemidiara, Budta, Bannu, Kakamega, Kallakurichi, Nowrangapur, Jepara, Yishui, Tirunelveli, Rangpur); Visakhapatnam added in place of Rasapudipalem. 491 cities became 473. Values of the other cities did not change.
 
 Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.
 
