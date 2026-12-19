@@ -439,7 +439,6 @@ Barranquilla,Colombia,CO,https://currentweather.org/barranquilla,0,0,0,0,0,0,0,0
 Bekasi,Indonesia,ID,https://currentweather.org/bekasi,0,0,0,0,0,0,0,0,0,0,0,0,0,Jan,Jan
 Belém,Brazil,BR,https://currentweather.org/belem,0,0,0,0,0,0,0,0,0,0,0,0,0,Jan,Jan
 Bogor,Indonesia,ID,https://currentweather.org/bogor,0,0,0,0,0,0,1,1,1,0,0,0,0,Jul,Jan
-Caloocan,Philippines,PH,https://currentweather.org/caloocan,0,1,0,0,0,0,0,0,0,0,0,0,0,Feb,Jan
 Chennai,India,IN,https://currentweather.org/chennai,3,1,0,0,0,0,0,0,0,0,0,1,0,Jan,Mar
 Conakry,Guinea,GN,https://currentweather.org/conakry,0,0,0,0,0,0,0,0,0,0,0,0,0,Jan,Jan
 Cần Thơ,Vietnam,VN,https://currentweather.org/can-tho,2,1,0,0,0,0,0,0,0,0,0,3,0,Dec,Mar
@@ -457,6 +456,7 @@ Lomé,Togo,TG,https://currentweather.org/lome,2,0,0,0,0,0,0,0,0,0,0,1,0,Jan,Feb
 Maceió,Brazil,BR,https://currentweather.org/maceio,0,0,0,0,0,0,2,3,1,0,0,0,0,Aug,Jan
 Makassar,Indonesia,ID,https://currentweather.org/makassar,0,0,0,0,0,0,0,0,1,0,0,0,0,Sep,Jan
 Manaus,Brazil,BR,https://currentweather.org/manaus,0,0,0,0,0,0,0,0,0,0,0,0,0,Jan,Jan
+Manila,Philippines,PH,https://currentweather.org/manila,0,1,0,0,0,0,0,0,0,0,0,0,0,Feb,Jan
 Maracaibo,Venezuela,VE,https://currentweather.org/maracaibo,0,1,0,0,0,0,0,0,0,0,0,0,0,Feb,Jan
 Medan,Indonesia,ID,https://currentweather.org/medan,0,0,0,0,0,0,0,0,0,0,0,0,0,Jan,Jan
 Mogadishu,Somalia,SO,https://currentweather.org/mogadishu,0,0,0,0,0,0,0,0,0,0,0,0,0,Jan,Jan
